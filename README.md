@@ -1,21 +1,13 @@
-# SubTranslateAI — téléchargements officiels
+# SubTranslateAI — official downloads
 
-Ce dépôt public contient uniquement les installateurs Windows officiels et les fichiers
-nécessaires aux mises à jour automatiques de SubTranslateAI.
+This repository contains the official Windows installers and automatic-update metadata for SubTranslateAI.
 
-## Installer l’application
+## Install
 
-Ouvrez la section **Releases**, choisissez la version la plus récente et téléchargez :
+Download `SubTranslateAI-Setup-<version>.exe` from the [latest release](https://github.com/Anass-Developper/SubTranslateAI-Releases/releases/latest). The `.blockmap` and `latest.yml` files are used by automatic updates and do not need to be downloaded manually.
 
-`SubTranslateAI-Setup-<version>.exe`
+The source code, documentation, issue tracker and Apache-2.0 license are available in the [main SubTranslateAI repository](https://github.com/Anass-Developper/SubTranslateAI).
 
-Les fichiers `.blockmap` et `latest.yml` sont utilisés automatiquement par le système de
-mise à jour. Il n’est pas nécessaire de les télécharger manuellement.
+## Security
 
-## Sécurité
-
-- Le code source de SubTranslateAI n’est pas publié dans ce dépôt.
-- Aucun fichier `.env`, aucune clé API et aucune donnée utilisateur ne sont hébergés ici.
-- Téléchargez l’application uniquement depuis les Releases de ce dépôt.
-
-Le logiciel est destiné à un usage personnel et reste soumis à sa licence propriétaire.
+Only download the installer from this repository. The installer is not code-signed yet, so Windows SmartScreen may display a warning. Never share credentials or personal subtitle data in a public issue. Report vulnerabilities privately through the main repository Security tab.
